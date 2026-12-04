@@ -1,6 +1,6 @@
 # Program synthesis
 
-This implementation implements counterexample-guided inductive synthesis for tiny unsigned bit-vector expressions. A learner selects a minimum-cost program fitting current examples; an exact finite verifier returns the first wrong input until the program is correct or the bounded grammar is exhausted. Every candidate, counterexample, eliminated function and full-domain output signature is replayable.
+This implementation implements counterexample-guided inductive synthesis for tiny unsigned bit-vector expressions. A learner selects a minimum-cost program fitting current examples; a verifier scans the bounded domain for a wrong input and feeds it back until the program is correct or the grammar is exhausted. Every candidate, counterexample, eliminated function and full-domain output signature is replayable.
 
 [Live inspector](https://midya8.github.io/program-synthesis/) | [Exact grammar, certificate and sources](CONTRACT.md)
 
